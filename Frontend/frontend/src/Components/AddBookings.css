@@ -1,0 +1,144 @@
+.add-booking
+{
+  background-color: #fff;
+}
+.add-booking-container {
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 20px;
+  background-color: #fff;
+  border-radius: 8px;
+  /* box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); */
+  font-family: Arial, sans-serif;
+}
+
+.add-booking-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.error-message {
+  background-color: #f8d7da;
+  border: 1px solid #f5c6cb;
+  color: #721c24;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 4px;
+}
+
+.success-message {
+  background-color: #d4edda;
+  border: 1px solid #c3e6cb;
+  color: #155724;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 4px;
+}
+
+.add-booking-form {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.class-selection-container,
+.seat-selection-container,
+.passenger-details-container {
+  width: calc(50% - 10px);
+  margin-bottom: 20px;
+}
+
+.class-options-container {
+  margin-left: 20px;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.class-option {
+  padding: 10px;
+  margin: 5px;
+  background-color: #f0f0f0;
+  border: 1px solid #ccc;
+  cursor: pointer;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  border-radius: 4px;
+}
+
+.class-option.selected {
+  background-color: #000079;
+  color: #fff;
+  font-weight: bold;
+}
+
+.class-option.disabled {
+  background-color: #ddd;
+  color: #888;
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+.passenger-input-field,
+.passenger-gender-field {
+  margin-bottom: 10px;
+  margin-left: 20px;
+  margin-right: 20px;
+}
+
+.passenger-input-field input {
+  width: 100%;
+  padding: 10px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+.passenger-input-field input:focus {
+  border-color: #000079;
+}
+
+.gender-radio {
+  margin-top: 10px;
+}
+
+.gender-radio label {
+  margin-right: 20px;
+}
+
+.gender-radio input[type="radio"] {
+  margin-right: 5px;
+}
+
+.submit-button-container {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.submit-button-container button {
+  background-color: #e65c00;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background-color 0.3s ease;
+}
+
+.submit-button-container button:hover {
+  background-color: #00005a;
+}
+
+.fare-details-container {
+  text-align: right;
+  margin-top: 20px;
+}
+
+@media (max-width: 768px) {
+  .class-selection-container,
+  .seat-selection-container,
+  .passenger-details-container {
+    width: 100%;
+  }
+}

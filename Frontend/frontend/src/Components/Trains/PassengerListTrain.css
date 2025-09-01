@@ -1,0 +1,95 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f0f0f0;
+}
+
+.passenger-list-container {
+  max-width: 100%;
+  padding: 20px;
+  background-color: #fff;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+}
+
+.passenger-form-list  {
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+}
+.passenger-form-list button {
+  margin-left: 10px;
+  border: none;
+  padding: 8px 16px;
+  background-color: #007bff;
+  color: #fff;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+label {
+  font-weight: bold;
+  margin-right: 10px;
+}
+
+.trainNumberInput-passenger input{
+  border-color: #0a025c;
+  width: 500px;
+  padding: 8px;
+  border: 1px solid #260a67;
+  border-radius: 4px;
+}
+.search-input-train-list input{
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.trainNumberInput{
+  padding: 8px;
+}
+.passenger-form-list button:hover {
+  background-color: #0056b3;
+}
+
+.search-bar {
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+}
+
+.search-bar input[type="text"] {
+  width: 250px;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.passenger-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.passenger-card {
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 15px;
+  background-color: #fff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.passenger-card h3 {
+  margin-bottom: 10px;
+  font-size: 1.2rem;
+}
+
+.passenger-card p {
+  margin: 5px 0;
+}

@@ -1,0 +1,185 @@
+/* TrainsTiers.css */
+
+.container-tier {
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 20px;
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.error {
+  color: #dc3545;
+  font-size: 16px;
+  margin-top: 10px;
+  text-align: center;
+}
+
+.search-container2 {
+  width: 600px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  margin-left: 12%;
+}
+
+.search-container2 .search-input {
+ 
+  
+  flex: 1;
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ced4da;
+  border-radius: 4px;
+}
+
+.search-container2 .add-tier-button12 {
+  padding: 10px 20px;
+  margin-right: 20%;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.search-container2 .add-tier-button12:hover {
+  background-color: #0056b3;
+}
+
+.fetched-tiers-container {
+  margin-top: 20px;
+}
+
+.fetched-tiers-container h3 {
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+.fetched-tiers-container ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.fetched-tiers-container .train-item {
+  background-color: #ffffff;
+  border: 1px solid #ced4da;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  padding: 15px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease;
+}
+
+.fetched-tiers-container .train-item:hover {
+  transform: translateY(-5px);
+}
+
+.fetched-tiers-container .train-details {
+  margin-bottom: 10px;
+}
+
+.fetched-tiers-container .train-details p {
+  margin-bottom: 5px;
+}
+
+.fetched-tiers-container .actions-tiers {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.fetched-tiers-container .actions-tiers button {
+  margin-left: 10px;
+  border: none;
+  padding: 8px 16px;
+  cursor: pointer;
+  border-radius: 4px;
+  font-size: 14px;
+  transition: background-color 0.3s ease;
+}
+
+.fetched-tiers-container .actions-tiers .edit-button {
+  background-color: #0f0f7f;
+  color: #ffffff;
+}
+
+.fetched-tiers-container .actions-tiers .edit-button:hover {
+  background-color: #0056b3;
+}
+
+.fetched-tiers-container .actions-tiers .save-button {
+  background-color: #28a745;
+  color: #ffffff;
+}
+
+.fetched-tiers-container .actions-tiers .save-button:hover {
+  background-color: #218838;
+}
+
+.fetched-tiers-container .actions-tiers .cancel-button {
+  background-color: #dc3545;
+  color: #ffffff;
+}
+
+.fetched-tiers-container .actions-tiers .cancel-button:hover {
+  background-color: #c82333;
+}
+
+.edit-form {
+  position: absolute;
+  top: 0;
+  right: 0;
+  background-color: #ffffff;
+  border: 1px solid #ced4da;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  width: 320px;
+  z-index: 1;
+}
+
+.edit-form h3 {
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+.edit-form label {
+  display: block;
+  margin-bottom: 8px;
+}
+
+.edit-form input[type="text"] {
+  width: 100%;
+  padding: 10px;
+  font-size: 14px;
+  border: 1px solid #ced4da;
+  border-radius: 4px;
+  margin-bottom: 10px;
+}
+
+.edit-form .actions-tiers {
+  margin-top: 10px;
+}
+
+.edit-form .actions-tiers button {
+  margin-right: 10px;
+}
+
+@media (max-width: 600px) {
+  .edit-form {
+    width: 100%;
+    max-width: 100%;
+    position: static;
+    margin-top: 20px;
+  }
+}

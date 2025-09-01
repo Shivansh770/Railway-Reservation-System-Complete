@@ -1,0 +1,126 @@
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+}
+
+.login-content {
+    display: flex;
+    width: 90%;
+    max-width: 700px;
+    background-color: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(41, 1, 110, 0.715); /* Add box shadow */
+}
+
+.login-image {
+    flex: 1.2;
+    background-image: url('login1.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.login-form {
+    flex: 1;
+    padding: 40px;
+}
+
+.login-form h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+    color: #333;
+}
+.input-field-add-user {
+    position: relative;
+    margin: 40px 0;
+  }
+  
+  .input-field-add-user input {
+    border: 0;
+    border-bottom: 1px solid #ccc;
+    padding: 7px 0;
+    background-color: #f5f6fd;
+    width: 100%;
+    box-sizing: border-box;
+    letter-spacing: 1px;
+    transition: border-color 0.3s ease;
+    font-size: 14px;
+  }
+  
+  .input-field-add-user input:focus {
+    outline: none;
+    border-color: #6c5dd3;
+  }
+  
+  .input-field-add-user .focus-border {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: #6c5dd3;
+    transition: 0.4s;
+  }
+  
+  .input-field-add-user input:focus ~ .focus-border {
+    width: 100%;
+    transition: 0.4s;
+  }
+
+.focus-border {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 3px;
+    background-color: #5e9ad6;
+    transition: 0.4s;
+}
+
+.input-field-add-user input:focus ~ .focus-border {
+    width: 100%;
+    transition: 0.4s;
+}
+
+.button-login {
+    width: 100%;
+    padding: 14px;
+    background-color: #5e9ad6;
+    color: #fff;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+    border-radius: 6px;
+    transition: background-color 0.3s ease;
+}
+
+.button-login:hover {
+    background-color: #357dbf;
+}
+
+.error-message {
+    color: #d32f2f;
+    margin-top: 10px;
+}
+
+.link-forgot-password {
+    display: block;
+    text-align: center;
+    margin-top: 10px;
+    color: #333;
+    text-decoration: none;
+}
+
+.link-forgot-password:hover {
+    text-decoration: underline;
+}
+
+.login-page{
+   background-color: #fff;
+}
+
+

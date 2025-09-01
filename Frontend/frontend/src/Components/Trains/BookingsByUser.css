@@ -1,0 +1,120 @@
+.container2 {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+    text-align: center;
+  }
+  
+  .error {
+    color: #dc3545;
+    font-size: 16px;
+    margin-top: 10px;
+    text-align: center;
+  }
+  
+  .search-container-booking {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    margin-bottom: 20px;
+  }
+  
+  .search-container-booking .search-input {
+    flex: 1;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ced4da;
+    border-radius: 4px;
+  }
+  
+  .search-container-booking .passengers-button {
+    padding: 10px 20px;
+    margin-left: 20px;
+    background-color: #0778f1;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+  }
+  
+  .search-container-booking .passengers-button:hover {
+    background-color: #3c71aa;
+  }
+  
+  .bookings-container {
+    align-items: center;
+    /* margin-right: 40px; */
+    margin-left: 20px;
+    margin-top: 20px;
+    justify-content: center; /* Center items horizontally */
+    flex-wrap: wrap; /* Allow items to wrap if necessary *
+  }
+  
+  .bookings-container h3 {
+    font-size: 20px;
+    margin-bottom: 15px;
+  }
+  
+  .bookings-container .bookings-list {
+    margin-right: 40px;
+    /* list-style-type: none; */
+    padding: 0;
+  }
+  
+  .bookings-container .booking-item {
+    margin-right: 40px;
+    width: 300px;
+    background-color: #ffffff;
+    border: 1px solid #ced4da;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease;
+  }
+  
+  .bookings-container .booking-item:hover {
+    transform: translateY(-5px);
+  }
+  
+  .booking-details {
+    margin-bottom: 10px;
+  }
+  
+  .booking-details p {
+    margin-bottom: 5px;
+  }
+  
+  .actions {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    margin-top: 10px;
+  }
+  
+  .actions button {
+    margin-left: 10px;
+    border: none;
+    padding: 8px 16px;
+    cursor: pointer;
+    border-radius: 4px;
+    font-size: 14px;
+    transition: background-color 0.3s ease;
+  }
+  
+  .actions .passengers-button {
+    background-color: #0778f1;
+    color: white;
+  }
+  
+  .actions .passengers-button:hover {
+    background-color: #3c71aa;
+  }
+  

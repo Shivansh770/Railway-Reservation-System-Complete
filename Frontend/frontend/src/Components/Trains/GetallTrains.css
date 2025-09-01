@@ -1,0 +1,111 @@
+/* GetallTrains.css */
+
+.getall-trains-container {
+  padding: 20px;
+}
+
+.train-list-container {
+  background-color: #fff;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.train-details-box {
+  margin-left: 100px;
+  margin-right: 100px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.train-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  border-bottom: 1px solid #ccc;
+}
+
+.train-details {
+  flex-grow: 1;
+}
+
+.train-detail {
+  margin-bottom: 10px;
+}
+
+.actions {
+  display: flex;
+  gap: 40px;
+}
+
+.actions .delete-icon,
+.actions .edit-icon {
+  cursor: pointer;
+  color: #ff0000;
+  font-size: 1.2em;
+}
+
+.actions .edit-icon {
+  color: #a1a9b0e5;
+}
+
+.actions .update-button,
+.actions .cancel-button,
+.actions .fetch-tiers-button {
+  padding: 5px 10px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.update-button {
+  background-color: #28a745;
+  color: #fff;
+}
+
+.cancel-button {
+  background-color: #dc3545;
+  color: #fff;
+}
+
+.fetch-tiers-button {
+  margin-left: 30px;
+  background-color: #17a2b8;
+  color: #fff;
+}
+
+.error-message {
+  color: #ff0000;
+}
+
+.search-container {
+  margin-left: 100px;
+  width: 600px;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.search-input {
+  width: 50px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  flex-grow: 1;
+  margin-right: 10px;
+}
+
+.add-train-button-container {
+  display: flex;
+  align-items: center;
+}
+
+.add-train-button {
+  padding: 10px 20px;
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}

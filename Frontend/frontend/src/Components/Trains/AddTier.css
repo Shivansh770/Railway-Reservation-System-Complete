@@ -1,0 +1,93 @@
+/* AddTier.css */
+
+.tier-form-container {
+    max-width: 400px; /* Adjust max-width as per your design */
+    margin: 20px auto; /* Auto margin to center horizontally */
+    padding: 40px;
+    background-color: #ffffff;
+    border: 1px solid #f8f2f2;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(248, 246, 246, 0.1);
+    font-family: 'Arial', sans-serif;
+  }
+  
+  .add-tier-input {
+    position: relative;
+    margin-bottom: 20px; /* Adjust spacing between fields */
+  }
+  
+  .add-tier-input label {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #999;
+    font-size: 16px;
+    pointer-events: none;
+    transition: top 0.2s, font-size 0.2s;
+  }
+  
+  .add-tier-input input {
+    border: 0;
+    border-bottom: 1px solid #ccc;
+    padding: 7px 10px;
+    background-color: #f5f6fd;
+    width: 100%;
+    box-sizing: border-box;
+    font-size: 16px;
+    transition: border-color 0.3s ease;
+    outline: none;
+  }
+  
+  .add-tier-input input:focus,
+  .add-tier-input input:not(:placeholder-shown) {
+    border-color: #6c5dd3;
+  }
+  
+  .add-tier-input label.active {
+    top: 0;
+    font-size: 12px;
+    color: #6c5dd3;
+  }
+  
+  .add-tier-button {
+    background: none;
+    border: 0;
+    border-radius: 999px;
+    box-sizing: border-box;
+    color: #fff;
+    cursor: pointer;
+    font-family: 'Arial', sans-serif;
+    font-size: 100%;
+    font-weight: 900;
+    line-height: 1.5;
+    padding: 0 3rem;
+    position: relative;
+    text-transform: uppercase;
+    height: 60px; /* Set height to match button height */
+  }
+  
+  .add-tier-button span {
+    font-weight: 900;
+    mix-blend-mode: difference;
+  }
+  
+  .add-tier-button:before {
+    background: #6c5dd3;
+    border-radius: 20px;
+    content: "";
+    height: calc(60px / 1.7); /* Adjust height calculation as per button height */
+    left: 0;
+    pointer-events: none;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    transition: 0.2s;
+    width: calc(60px / 1.7); /* Adjust width calculation as per button height */
+  }
+  
+  .add-tier-button:hover:before {
+    left: 0;
+    width: 100%;
+  }
+  

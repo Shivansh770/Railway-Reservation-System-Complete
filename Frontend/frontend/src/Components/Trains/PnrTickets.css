@@ -1,0 +1,133 @@
+.ticket-wrapper {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+  
+  .ticket-card {
+    border: 2px solid #333;
+    border-radius: 8px;
+    overflow: hidden;
+    background-color: #fff;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  .ticket-header {
+    background-color: #35177a;
+    color: #fff;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+  }
+  
+  .brand-logo {
+    /* background-color: #fff; */
+    height: 30px;
+    width: 70px;
+    margin-right: 10px;
+  }
+  
+  .ticket-header h3 {
+    margin: 0;
+    font-size: 18px;
+  }
+  
+  .ticket-body {
+    padding: 20px;
+  }
+  
+  .content-section {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+  }
+  
+  .label-name {
+    display: flex;
+    align-items: center;
+    margin-right: 10px;
+    font-size: 16px;
+  }
+  
+  .data-value {
+    padding: 8px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    outline: none;
+  }
+  
+  .fetch-button {
+    background-color: #1fd84a;
+    color: #fff;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .fetch-button:hover {
+    background-color: #331182;
+  }
+  
+  .passenger-section {
+    margin-top: 20px;
+  }
+  
+  .info-line {
+    display: flex;
+    margin-bottom: 10px;
+  }
+  
+  .parameter {
+    flex: 1;
+    font-weight: bold;
+  }
+  
+  .detail-data {
+    flex: 3;
+    padding-left: 10px;
+  }
+  
+  .booking-section {
+    border-top: 1px solid #ccc;
+    padding-top: 10px;
+    margin-top: 20px;
+  }
+  
+  .booking-section h3 {
+    font-size: 18px;
+    margin-top: 0;
+  }
+  
+  .ticket-footer {
+    background-color: #331182;
+    color: #fff;
+    padding: 10px;
+    text-align: center;
+    border-top: 2px solid #333;
+  }
+  
+  .ticket-footer p {
+    margin: 0;
+    font-size: 14px;
+  }
+  /* Existing styles remain unchanged */
+
+.pdf-button {
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-left: 10px;
+  }
+  
+  .pdf-button:hover {
+    background-color: #0056b3;
+  }
+  

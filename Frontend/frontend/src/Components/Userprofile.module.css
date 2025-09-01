@@ -1,0 +1,136 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* General styling */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+.container {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* Sidebar styling */
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 260px;
+  background: #11101d;
+  z-index: 100;
+  transition: all 0.5s ease;
+}
+
+.sidebar .logoDetails {
+  height: 60px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sidebar .logoDetails i {
+  font-size: 30px;
+  color: #fff;
+  margin-right: 10px;
+}
+
+.sidebar .logoDetails .logoName {
+  font-size: 22px;
+  color: #fff;
+  font-weight: 600;
+}
+
+.sidebar .navLinks {
+  padding-top: 20px;
+}
+
+.sidebar .navLinks li {
+  list-style: none;
+  margin-bottom: 15px;
+}
+
+.sidebar .navLinks li a {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: #fff;
+  transition: all 0.3s ease;
+  padding: 10px;
+}
+
+.sidebar .navLinks li a:hover {
+  background-color: #1d1b31;
+}
+
+.sidebar .navLinks li a i {
+  margin-right: 10px;
+}
+
+.sidebar .profileDetails {
+  position: fixed;
+  bottom: 0;
+  width: 260px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #1d1b31;
+  padding: 12px 0;
+  transition: all 0.5s ease;
+}
+
+.sidebar .profileDetails .profileName,
+.sidebar .profileDetails .job {
+  color: #fff;
+  font-size: 18px;
+  font-weight: 500;
+  white-space: nowrap;
+  margin-right: 10px;
+}
+
+.sidebar .profileDetails .job {
+  font-size: 12px;
+}
+
+/* Main content styling */
+.content {
+  flex: 1;
+  padding: 20px;
+  margin-left: 260px; /* Adjusted to match sidebar width */
+}
+
+/* Submenu styling */
+.subMenu {
+  padding: 6px 6px 14px 80px;
+  margin-top: -10px;
+  background: #1d1b31;
+  display: none;
+}
+
+.subMenu a {
+  color: #fff;
+  font-size: 15px;
+  padding: 5px 0;
+  white-space: nowrap;
+  opacity: 0.6;
+  transition: all 0.3s ease;
+}
+
+.subMenu a:hover {
+  opacity: 1;
+}
+
+.arrow {
+  color: #fff;
+  font-size: 20px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.showMenu .arrow {
+  transform: rotate(-180deg);
+}

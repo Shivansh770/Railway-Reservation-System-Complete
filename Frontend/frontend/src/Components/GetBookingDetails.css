@@ -1,0 +1,56 @@
+.containerbg {
+    display: flex;
+    background-color: #fff;
+  }
+  
+  .bookings-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* Three items per row */
+    gap: 20px;
+  }
+  
+  .booking-item {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 15px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  
+  .booking-item:hover {
+    transform: translateY(-5px);
+  }
+  
+  .booking-details {
+    flex: 1;
+  }
+  
+  .booking-details p {
+    margin: 0;
+    font-size: 14px;
+  }
+  
+  .cancel-button-booking {
+    align-self: flex-end;
+    background-color: #dc3545;
+    color: #fff;
+    border: none;
+    padding: 6px 12px;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+  }
+  
+  .cancel-button-booking :hover {
+    background-color: #c82333;
+  }
+
+  cancel-button-booking2 :disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+  }
+  

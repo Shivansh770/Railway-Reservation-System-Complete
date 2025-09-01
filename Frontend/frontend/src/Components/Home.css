@@ -1,0 +1,288 @@
+/* Home.css */
+ 
+.home-container {
+    display: flex 0;
+    flex-direction: column;
+    align-items: center;
+    /* margin: 10px; */
+    /* padding: 10px; */
+}
+ 
+.image-container {
+    width: 100%;
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+}
+ 
+.home-image {
+    width: 100%;
+    height: auto;
+}
+ 
+.info-container {
+    position: absolute;
+    top: 40%;
+    left: 25%;
+    transform: translate(-50%, -50%);
+    background: rgba(255, 255, 255);
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    width: 420px;
+    height: 470px;
+}
+.info-buttons {
+    width: 100%;
+    display: flex;
+    justify-content: space-between; /* Ensures buttons span full width */
+    /* margin-bottom: 10px; Adjust spacing between buttons and other content */
+}
+
+.info-buttons button {
+    flex: 1; /* Buttons will take equal width */
+    padding: 10px;
+    border: none;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+ 
+.quote {
+    padding-top: 100px;
+    color: rgb(46, 46, 140);
+    font-size: 1.2rem;
+    font-weight: bold;
+    text-align: center;
+   
+}
+ 
+.form-container {
+    padding-top: 30%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+ 
+.input-container12 {
+    display: inline-block;
+    padding: auto;
+    width: 100%;
+    margin-bottom: 20px;
+    
+}
+ 
+input[type="text"] {
+    width: 37%;
+    padding: 10px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+    border: 1px solid #000079;
+}
+ 
+.button-container1 {
+    width: 100%;
+    display: flex;
+    justify-content: flex-start;
+    margin-top: 20px;
+    bottom: 10px;
+}
+ 
+button[type="submitt"] {
+    background-color: #f58220;
+    color: #fff;
+    padding: 8px 14px;
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+ 
+.buttonv[type="submitt"]:hover {
+    background-color: #e0701a;
+}
+ 
+.train-list-containern {
+    width: 40%;
+    margin-left: 50px; /* Adjust this value as needed to create the desired gap */
+    /* background: rgba(255, 255, 255, 0.0); */
+    padding: 20px;
+    border-radius: 8px;
+    /* box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); */
+    position: absolute;
+    top: 40%;
+    left: 65%; /* Adjust this value as needed to position the train list container */
+    transform: translate(-50%, -50%);
+}
+ 
+.error-message {
+    color: red;
+    text-align: center;
+}
+ 
+.train-list {
+    margin-top: 20px;
+}
+ 
+.train-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    background-color: #fff
+    ;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, );
+}
+ 
+.train-photo img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-right: 20px;
+}
+ 
+.train-details {
+    flex: 1;
+}
+ 
+.train-details div {
+    margin-bottom: 5px;
+}
+ 
+.train-details button {
+    background-color: #4caf50;
+    color: #fff;
+    padding: 5px 10px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+ 
+.train-details button:hover {
+    background-color: #45a049;
+}
+
+.location-icon {
+    margin-right: 10px; /* Adjust spacing between icon and input */
+}
+.buttonx {
+    background-color: #000079; /* Blue background color */
+    color: #fff; /* White text color */
+    border: none; /* Remove default border */
+    padding: 10px 20px; /* Padding inside the button */
+    font-size: 16px; /* Font size */
+    cursor: pointer; /* Cursor style on hover */
+    border-radius: 4px; /* Rounded corners */
+    outline: none; /* Remove outline on focus */
+    transition: background-color 0.3s ease; /* Smooth background color transition */
+  }
+  
+  .buttonx:hover {
+    background-color: #02024e; /* Darker blue on hover */
+  }
+  
+  .train-item.selected {
+    background-color: #fff; /* White background color for selected train */
+  }
+
+  /* Adjusted input box styling */
+.additional-info-input {
+    width: 30%; /* Adjust width as needed */
+    padding: 10px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+    margin-left: 30px; /* Adjust spacing between input boxes */
+    border-color: #000079;
+  }
+
+.buttonv {
+    background-color: #f58220;
+    color: #fff;
+    padding: 8px 14px;
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+
+.suggestions-list {
+    position: absolute;
+    background-color: white;
+    border: 1px solid #ccc;
+    z-index: 1000; /* Ensure suggestions appear above other elements */
+    width: calc(40% - 20px); /* Adjust width as needed */
+    max-height: 150px;
+    overflow-y: auto;
+    margin-left: 20px;
+    margin-top: 2px; /* Adjust this value as needed */
+    padding: 0;
+    list-style: none;
+  }
+  
+  .suggestions-list li {
+    padding: 10px;
+    cursor: pointer;
+  }
+  
+  .suggestions-list li:hover {
+    background-color: #eee;
+  }
+
+  .footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #f8f8f8;
+    margin-top: 50px;
+  }
+  
+  .footer h2 {
+    margin-bottom: 20px;
+    font-size: 1.5em;
+    color: #333;
+  }
+  
+  .service-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+  }
+  
+  .service-link {
+    text-decoration: none;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .service-icon {
+    font-size: 2em;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 50%;
+    padding: 10px;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .service-name {
+    font-size: 0.9em;
+    font-weight: bold;
+  }
+  
+  

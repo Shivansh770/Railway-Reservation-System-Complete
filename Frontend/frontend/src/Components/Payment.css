@@ -1,0 +1,61 @@
+.upi-payment-container {
+    max-width: 400px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #ffffff;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    font-family: 'Arial', sans-serif;
+    text-align: center;
+}
+
+.upi-payment-container h2 {
+    margin-bottom: 20px;
+}
+
+.error-message {
+    color: red;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.app-list {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.app-button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    margin: 0 10px;
+    transition: transform 0.2s ease;
+}
+
+.app-button.selected {
+    transform: scale(1.1);
+}
+
+.app-logo {
+    width: 100px; /* Adjust size of payment app logos */
+}
+
+.btn-continue {
+    background-color: #6c5dd3;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 4px;
+    width: 100%;
+    display: block;
+    transition: background-color 0.3s ease;
+    margin-top: 10px;
+}
+
+.btn-continue:hover {
+    background-color: #563ba8;
+}

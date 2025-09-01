@@ -1,0 +1,201 @@
+/* AdminHomePage.css */
+
+.admin-home-page {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #444;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+h1 {
+    font-size: 2.5rem;
+    font-weight: 600;
+    color: #333;
+    margin: 0;
+}
+
+.main {
+    display: flex;
+    justify-content: center;
+}
+
+.image-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.image-box {
+    position: relative;
+    width: 250px;
+    height: 250px;
+    margin: 20px;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.image-box:hover {
+    transform: translateY(-5px);
+}
+
+.image-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.image-name-box {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 10px;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+.image-name {
+    color: #fff;
+    font-weight: 600;
+    font-size: 1.2rem;
+    margin: 0;
+    text-align: center;
+}
+
+footer {
+    text-align: center;
+    margin-top: 40px;
+    /* padding: 10px 0; */
+    background-color: #f0f0f0;
+    border-top: 1px solid #ddd;
+}
+
+footer p {
+    font-size: 0.9rem;
+    color: #777;
+}
+
+.admin-home-page {
+    /* Your existing styles */
+}
+
+.available-seats-link {
+    position: fixed;
+    bottom: 20px; /* Adjust as needed */
+    right: 20px; /* Adjust as needed */
+    z-index: 1000; /* Ensure it's above other content */
+}
+
+.available-seats-link button {
+    background-color: rgba(251, 190, 6, 0.7); /* Semi-transparent background */
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5); /* Shadow effect */
+    animation: penetrate 0.5s ease forwards; /* Animation effect */
+    opacity: 0; /* Initially hidden */
+}
+
+@keyframes penetrate {
+    0% {
+        transform: scale(0.8);
+        opacity: 0;
+    }
+    80% {
+        transform: scale(1.1);
+        opacity: 1;
+    }
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.available-seats-link button:hover {
+    background-color: rgba(248, 139, 7, 0.9); /* Darker background on hover */
+}
+
+/* AdminHomePage.css */
+
+/* Footer styling */
+.footer-admin {
+    background-color: #fff;
+    color: #333;
+    /* padding: 40px 0; */
+    font-size: 14px;
+    line-height: 1.6;
+    box-shadow: 0px -2px 10px rgba(0, 0, 0, 0.1); /* Adds a subtle shadow at the bottom */
+}
+
+.footer-admin-content {
+    max-width: 100%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start; /* Align items at the start */
+    flex-wrap: wrap;
+}
+
+.footer-admin-section {
+    flex: 1 1 250px;
+    margin-right: 30px;
+}
+
+.footer-title {
+    color: #333;
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.footer-admin-section ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.footer-admin-section ul li {
+    margin-bottom: 8px;
+}
+
+.footer-admin-section a {
+    color: #666;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-admin-section a:hover {
+    color: #333;
+}
+
+.social {
+    display: flex;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.social a {
+    margin-right: 15px;
+    color: #666;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.social a:hover {
+    color: #333;
+}
+
+
